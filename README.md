@@ -1,4 +1,4 @@
-# practice2
+# pr2
 
 # Дата и время, работа с классами Date и Calendar
 
